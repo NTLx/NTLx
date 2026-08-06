@@ -1,57 +1,100 @@
 <div align="center">
 
-<!-- 暗色主题标题 -->
-<img src="assets/header.svg#gh-dark-mode-only" alt="NTLx" width="800"/>
-<!-- 亮色主题标题 -->
-<img src="assets/header-light.svg#gh-light-mode-only" alt="NTLx" width="800"/>
+<img src="assets/header.svg#gh-dark-mode-only" alt="NTLx — AI Product Builder" width="800"/>
+<img src="assets/header-light.svg#gh-light-mode-only" alt="NTLx — AI Product Builder" width="800"/>
+
+<br/>
+
+I build practical AI products, agent workflows, and digital systems for real-world work.
+
+[Website](https://ntlx.github.io) · [GitHub](https://github.com/NTLx)
 
 </div>
 
-<div align="center">
+---
 
-<details open>
-<summary><b>🌐 关于我 / About me</b></summary>
+## About
 
-🇨🇳 **中文**
+I work at the intersection of **AI products, enterprise digital transformation, and bioinformatics**.
 
-一名 AI/LLM 应用探索者，喜欢用代码造工具、把玩技术。在医疗科技公司上班之余，折腾 AI 编码助手、Agent 工作流、微信生态工具与跨平台桌面应用。相信「Play with music」——技术本就该是好玩的。
+My focus is turning LLMs from standalone chat tools into reliable working systems: agent workflows, internal platforms, automation pipelines, local-first tools, and cross-platform applications.
+
+- Build AI products and Agent-enabled workflows for real business processes
+- Explore agentic engineering, context engineering, and AI-native knowledge systems
+- Apply software engineering to healthcare, genomics, and laboratory workflows
+- Favor simple, maintainable systems over unnecessary complexity
 
 <details>
-<summary>🇬🇧 English version</summary>
+<summary><b>中文简介</b></summary>
 
-An AI/LLM application explorer who loves building tools and tinkering with tech. Outside of work at Medical Company, I hack on AI coding assistants, agent workflows, WeChat-ecosystem tools, and cross-platform desktop apps. I believe in "Play with music" — tech should be fun.
+医疗科技领域的 AI 产品负责人，长期关注 **AI Agent、企业数字化与生物信息学**。
 
-</details>
-
-</details>
-
-<details open>
-<summary><b>🧰 技术栈 / Tech stack</b></summary>
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TS"/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
-  <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vue.js&logoColor=white" alt="Vue"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri"/>
-</p>
+我主要探索如何把大模型从独立对话工具转化为可靠的工作系统，包括 Agent 工作流、企业内部平台、自动化流水线、本地优先工具和跨平台桌面应用。
 
 </details>
 
-</div>
+## Currently exploring
+
+- **Agentic engineering** — agents, tool use, verification, context engineering, and workflow orchestration
+- **Enterprise AI** — turning fragmented business processes into maintainable AI-enabled systems
+- **AI × Bioinformatics** — applying AI and software engineering to genomics and laboratory workflows
+- **Local-first tools** — privacy-preserving CLI, desktop, and personal knowledge infrastructure
+
+## Featured projects
+
+### [CMTools](https://github.com/NTLx/CMTools)
+
+A cross-platform chromatography and bioinformatics desktop toolkit built with **Tauri 2, Vue 3, TypeScript, and Rust**. It packages domain-specific command-line tools into a unified workflow for laboratory data processing.
+
+`Tauri` `Vue` `TypeScript` `Rust` `Bioinformatics`
+
+### [Agentic Work Atlas](https://github.com/NTLx/agentic-work-atlas)
+
+A structured knowledge system for studying how **AI and agents reshape software engineering, organizations, knowledge work, and human judgment**. It combines source collection, LLM-assisted compilation, auditing, and publishing into a maintainable workflow.
+
+`Agentic Engineering` `Knowledge Systems` `Context Engineering` `LLM Wiki`
+
+## Toolbox
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**AI & Agent Systems**
+
+`LLM Applications` · `Agent Workflows` · `RAG` · `MCP` · `Dify` · `LangChain` · `Prompt & Context Engineering`
+
+</td>
+<td valign="top" width="50%">
+
+**Product & Engineering**
+
+`Python` · `TypeScript` · `Vue` · `Rust` · `Tauri` · `Docker` · `Linux` · `GitHub Actions`
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+**Bioinformatics & Healthcare**
+
+`Genomics` · `Clinical Genetics` · `NGS Workflows` · `Laboratory Automation` · `Scientific Software`
+
+</td>
+<td valign="top" width="50%">
+
+**What I build**
+
+`Internal Platforms` · `Cross-platform Apps` · `CLI Tools` · `Knowledge Systems` · `Automation Pipelines`
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
-<!-- 动态卡 2×2 网格 -->
-
-<img src="https://github-readme-stats.vercel.app/api?username=NTLx&show_icons=true&theme=transparent&hide_border=true&bg_color=00000000" height="170" alt="stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NTLx&layout=compact&theme=transparent&hide_border=true&bg_color=00000000&exclude_repo=RSSHub,new-api,baoyu-skills,scansci-pdf,wx-cli,wechat-decrypt,wechat-cli,langchain-oceanbase,cc-connect" height="170" alt="top langs"/>
-
-<img src="https://streak-stats.demolab.com/?user=NTLx&theme=transparent&hide_border=true&background=00000000&ring=a855f7&fire=22d3ee&currLabel=c9d1d9&sideLabels=c9d1d9&dates=6e7681" height="170" alt="streak"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NTLx&theme=react-dark&hide_border=true&color=a855f7&line=22d3ee&point=ffffff" width="640" alt="activity graph"/>
+*Play with music — technology should be useful, understandable, and fun to build.*
 
 </div>
-
-<!-- Pinned Repos 由 GitHub 原生渲染，本 README 不重复造卡 -->
