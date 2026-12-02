@@ -5,7 +5,7 @@
 
 <br/>
 
-I build practical AI products, agent workflows, and digital systems for real-world work.
+Building practical AI products, agent infrastructure, and developer tools for real-world workflows.
 
 [Website](https://ntlx.github.io) · [GitHub](https://github.com/NTLx)
 
@@ -42,15 +42,27 @@ My focus is turning LLMs from standalone chat tools into reliable working system
 
 ## Featured projects
 
+### [ServerFS MCP](https://github.com/NTLx/ServerFS_MCP)
+
+A cross-platform, self-hosted MCP filesystem server that connects AI clients to scoped local workspaces, with controlled file operations, repository operations, and optional host-native agent delegation.
+
+`MCP` `Python` `Agent Bridge` `Self-hosted` `Cross-platform`
+
+### [CodexSatellites](https://github.com/NTLx/CodexSatellites)
+
+A native macOS utility that brings ambient Codex quota monitoring to the MacBook notch and desktop widgets, designed to stay visible without interrupting your workflow.
+
+`Swift` `SwiftUI` `WidgetKit` `macOS` `Codex`
+
 ### [CMTools](https://github.com/NTLx/CMTools)
 
-A cross-platform chromatography and bioinformatics desktop toolkit built with **Tauri 2, Vue 3, TypeScript, and Rust**. It packages domain-specific command-line tools into a unified workflow for laboratory data processing.
+A cross-platform chromatography and bioinformatics desktop toolkit that brings domain-specific command-line tools into a unified laboratory data processing workflow.
 
 `Tauri` `Vue` `TypeScript` `Rust` `Bioinformatics`
 
 ### [Agentic Work Atlas](https://github.com/NTLx/agentic-work-atlas)
 
-A structured knowledge system for studying how **AI and agents reshape software engineering, organizations, knowledge work, and human judgment**. It combines source collection, LLM-assisted compilation, auditing, and publishing into a maintainable workflow.
+A structured knowledge system exploring how AI agents reshape software engineering, organizations, knowledge work, and human judgment through LLM-assisted knowledge workflows.
 
 `Agentic Engineering` `Knowledge Systems` `Context Engineering` `LLM Wiki`
 
@@ -62,30 +74,30 @@ A structured knowledge system for studying how **AI and agents reshape software 
 
 **AI & Agent Systems**
 
-`LLM Applications` · `Agent Workflows` · `RAG` · `MCP` · `Dify` · `LangChain` · `Prompt & Context Engineering`
+`LLM Applications` · `MCP` · `Agent Orchestration` · `Context Engineering` · `RAG` · `Evaluation`
 
 </td>
 <td valign="top" width="50%">
 
-**Product & Engineering**
+**Software Engineering**
 
-`Python` · `TypeScript` · `Vue` · `Rust` · `Tauri` · `Docker` · `Linux` · `GitHub Actions`
+`Python` · `Swift` · `TypeScript` · `Rust` · `Vue` · `Tauri` · `SwiftUI`
 
 </td>
 </tr>
 <tr>
 <td valign="top" width="50%">
 
-**Bioinformatics & Healthcare**
+**Infrastructure & Automation**
 
-`Genomics` · `Clinical Genetics` · `NGS Workflows` · `Laboratory Automation` · `Scientific Software`
+`Linux` · `Docker` · `Self-hosting` · `GitHub Actions` · `Workflow Automation` · `AI Infrastructure`
 
 </td>
 <td valign="top" width="50%">
 
-**What I build**
+**Bioinformatics & Healthcare**
 
-`Internal Platforms` · `Cross-platform Apps` · `CLI Tools` · `Knowledge Systems` · `Automation Pipelines`
+`Genomics` · `Clinical Genetics` · `NGS Workflows` · `Laboratory Automation` · `Scientific Software`
 
 </td>
 </tr>
